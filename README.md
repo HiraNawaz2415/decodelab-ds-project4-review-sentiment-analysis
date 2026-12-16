@@ -123,12 +123,44 @@ flowchart TD
     N --> O["New Review Sentiment Prediction"]
 ```
 
+## 3.1 Figures and Visualizations
+
+This section presents the key visualizations generated during the NLP Sentiment Analysis project.
+
+### 3.1.1 Exploratory Data Analysis (EDA)
+
+**Class Distribution**
+
+![Sentiment Distribution](figures/fig1.png)
+
+**Review Length Distribution**
+
+![Review Length Distribution](figures/fig2.png)
+
+### 3.1.2 Text Analysis
+
+**Word Cloud – Positive Reviews & Negative Reviews**
+
+![Positive & negative Word Cloud](figures/fig3.png)
+### 3.1.3 Model Evaluation
+
+**Confusion Matrix**
+
+![Confusion Matrix & ROC Curve](figures/fig5.png)
+
+**Effect of laplace smotting on accuracy**
+![Negation Ablation](figures/fig4.png)
+
+**Strongest Positive & Negative Terms**
+
+![Negation Ablation](figures/fig6.png)
+
 ### Main Project Stages
 
 | Stage | Implementation |
 |---|---|
 | Data Collection | Kaggle IMDb dataset |
-| Data Exploration ![EDA](figures/fig1.png) | Pandas, Matplotlib and Seaborn |
+| Data Exploration| Pandas, Matplotlib and Seaborn |
 | Data Cleaning | Duplicate removal and text cleaning |
 | NLP Processing | Tokenization, POS tagging and lemmatization |
 | Feature Extraction | TF-IDF |
@@ -268,6 +300,7 @@ All three models use the same TF-IDF features and held-out test set.
 ## 7. Results
 
 The notebook uses a stratified 80/20 train-test split with a fixed random seed of 42.
+
 
 ### Dataset Split
 
