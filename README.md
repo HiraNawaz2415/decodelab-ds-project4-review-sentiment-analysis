@@ -128,8 +128,7 @@ flowchart TD
 | Stage | Implementation |
 |---|---|
 | Data Collection | Kaggle IMDb dataset |
-| Data Exploration | Pandas, Matplotlib and Seaborn |
-![EDA](figures/fig1.png)
+| Data Exploration ![EDA](figures/fig1.png) | Pandas, Matplotlib and Seaborn |
 | Data Cleaning | Duplicate removal and text cleaning |
 | NLP Processing | Tokenization, POS tagging and lemmatization |
 | Feature Extraction | TF-IDF |
